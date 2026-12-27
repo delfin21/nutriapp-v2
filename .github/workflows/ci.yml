@@ -24,7 +24,7 @@ jobs:
         if: ${{ hashFiles('package.json') != '' }}
         uses: actions/setup-node@v7
         with:
-          node-version-file: '.nvmrc'
+          node-version-file: ".nvmrc"
           cache: npm
       - name: Install dependencies
         if: ${{ hashFiles('package.json') != '' }}
@@ -41,6 +41,13 @@ jobs:
       - name: Build
         if: ${{ hashFiles('package.json') != '' }}
         run: npm run build
+      - name: Start local database
+        if: ${{ hashFiles('supabase/config.jsonc') != '' }}
+        run: npx --no-install supabase db start
+
+      - name: Database tests
+        if: ${{ hashFiles('supabase/config.jsonc') != '' }}
+        run: npm run db:test
       - name: Planning-only status
         if: ${{ hashFiles('package.json') == '' }}
         run: 'echo "Planning-only starter. Application checks will run when package.json is committed."'
