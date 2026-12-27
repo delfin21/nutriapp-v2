@@ -4,7 +4,7 @@ NutriApp is a portfolio rebuild of a FEU Alabang capstone agricultural marketpla
 
 ## Current status
 
-Planning baseline approved; application development has not started. This starter establishes repository conventions and a proposed issue backlog. No live service, Supabase project, Xendit checkout, Vercel deployment or public demo exists yet.
+Planning baseline approved and repository foundation merged (PR #2). The Next.js scaffold is the first implementation task (#19). No live service, Supabase project, Xendit checkout, Vercel deployment or public demo exists yet.
 
 ## Planned stack
 
@@ -29,4 +29,23 @@ The first release is non-commercial and uses synthetic data. Simulated per-selle
 - [Repository setup guide](docs/GITHUB-SETUP.md)
 - [Contributing workflow](CONTRIBUTING.md)
 
-Run `python scripts/validate_backlog.py` from the repository root to validate the starter issue manifest. Application commands will be added in M02-03 and verified before CI is marked ready.
+## Local development
+
+Install Node.js 24 (see .nvmrc) and npm. In the repository root:
+
+```bash
+npm ci
+npm run dev
+```
+
+Open http://localhost:3000. This is a development placeholder, not the final Figma-based UI.
+
+```bash
+python3 scripts/validate_backlog.py
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```
+
+The app uses the official Next.js TypeScript/Tailwind scaffold and manually configured shadcn/ui tokens, aliases and utility helper. The shadcn registry was unreachable during setup, so CLI component generation remains to be verified. The Next.js ESLint configuration still brings several plugins declaring older peer ranges; npm may warn while installing, but the current lint and build checks pass. Do not use real credentials or original unapproved assets.

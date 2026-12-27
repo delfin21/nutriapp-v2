@@ -26,3 +26,8 @@ figma-exports/
 research/
 private-docs/
 *.fig
+
+# TypeScript and generated Next.js files
+*.tsbuildinfo
+next-env.d.ts
+/build/
