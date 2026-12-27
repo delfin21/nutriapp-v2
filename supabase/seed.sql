@@ -1,0 +1,4 @@
+-- Local development seed data only.
+-- Catalog reference data is managed by migrations.
+-- Fictional users, farmers, products, and orders
+-- will be added during their respective milestones.

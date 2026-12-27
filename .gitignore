@@ -31,3 +31,5 @@ private-docs/
 *.tsbuildinfo
 next-env.d.ts
 /build/
+# Temporary Supabase Studio queries
+supabase/snippets/
