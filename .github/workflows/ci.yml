@@ -1,0 +1,46 @@
+name: CI
+on:
+  pull_request:
+    branches: [dev, main]
+  push:
+    branches: [dev, main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify backlog manifest
+        run: python3 scripts/validate_backlog.py
+      - name: Require npm lockfile when app exists
+        if: ${{ hashFiles('package.json') != '' }}
+        run: test -f package-lock.json
+      - name: Use Node.js
+        if: ${{ hashFiles('package.json') != '' }}
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install dependencies
+        if: ${{ hashFiles('package.json') != '' }}
+        run: npm ci
+      - name: Lint
+        if: ${{ hashFiles('package.json') != '' }}
+        run: npm run lint
+      - name: Typecheck
+        if: ${{ hashFiles('package.json') != '' }}
+        run: npm run typecheck
+      - name: Tests
+        if: ${{ hashFiles('package.json') != '' }}
+        run: npm test
+      - name: Build
+        if: ${{ hashFiles('package.json') != '' }}
+        run: npm run build
+      - name: Planning-only status
+        if: ${{ hashFiles('package.json') == '' }}
+        run: 'echo "Planning-only starter. Application checks will run when package.json is committed."'

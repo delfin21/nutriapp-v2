@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "M01-01",
+    "title": "[M01-01] Write PRD: goals, user roles, core user journeys, exclusions and success criteria. Baseline approved 2...",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "Write PRD: goals, user roles, core user journeys, exclusions and success criteria. Baseline approved 27 December 2026.",
+    "acceptance": [
+      "Owner-approved PRD includes goals, roles, exclusions, critical acceptance criteria.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-02",
+    "title": "[M01-02] Finalize buyer, farmer and admin navigation and page inventory. Sitemap approved 27 December 2026",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "Finalize buyer, farmer and admin navigation and page inventory. Sitemap approved 27 December 2026; all 23 Figma references recorded.",
+    "acceptance": [
+      "All 23 Figma export references and access-level routes inventoried.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-03",
+    "title": "[M01-03] Define verification, product approval, inventory, order, payment, cancellation and return rules. Core...",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Define verification, product approval, inventory, order, payment, cancellation and return rules. Core baseline approved; remaining dependencies in A10 stay open and must be settled before their affected implementation.",
+    "acceptance": [
+      "Record agreed delivery/pickup, final policy/privacy details and provider state decisions before affected features.",
+      "Keep unsettled D04/D08 and post-release refund restrictions explicitly blocked; do not assume free delivery or live payouts."
+    ]
+  },
+  {
+    "id": "M01-04",
+    "title": "[M01-04] Preserve 23 exported original desktop Figma screens",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Preserve 23 exported original desktop Figma screens; design and approve missing screens in the same design language, and adapt for tablet/mobile without unnecessary redesign.",
+    "acceptance": [
+      "Preserve all mapped original screen visual references and approved new screen concepts.",
+      "Implement and review responsive layouts; no unapproved asset publication or major redesign."
+    ]
+  },
+  {
+    "id": "M01-04a",
+    "title": "[M01-04a] Authentication design preview (login, registration, recovery, reset, email confirmation)",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "Authentication design preview (login, registration, recovery, reset, email confirmation); owner approved.",
+    "acceptance": [
+      "Approved authentication, registration, recovery, reset and email confirmation concepts.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-04b",
+    "title": "[M01-04b] Buyer product detail, order detail, receipt evidence, issue/return form and payment result",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "Buyer product detail, order detail, receipt evidence, issue/return form and payment result; owner approved.",
+    "acceptance": [
+      "Approved buyer product/order, evidence, issue and payment-result concepts.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-04c",
+    "title": "[M01-04c] Farmer add/edit products, order fulfillment and shipment evidence, earnings and analytics",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "Farmer add/edit products, order fulfillment and shipment evidence, earnings and analytics; owner approved.",
+    "acceptance": [
+      "Approved farmer product, order, evidence, earnings and analytics concepts.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-04d",
+    "title": "[M01-04d] Admin suite, verification, moderation, order/payment oversight, release queue and disputes",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "Admin suite, verification, moderation, order/payment oversight, release queue and disputes; owner approved.",
+    "acceptance": [
+      "Approved admin moderation, release and dispute concepts.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-04e",
+    "title": "[M01-04e] Supporting-page design preview (draft Privacy, Terms, Returns & Refunds and Buyer Protection policies",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "Supporting-page design preview (draft Privacy, Terms, Returns & Refunds and Buyer Protection policies; help/contact; notifications; system states; responsive concepts) owner approved. Final policy wording and actual responsive QA remain separate.",
+    "acceptance": [
+      "Approved supporting policy/help/notification/system and responsive concepts; final wording and QA remain separate.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-04f",
+    "title": "[M01-04f] Confirm responsive treatments during implementation: all original 23 screens, new flows, 360/390/768/1...",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Confirm responsive treatments during implementation: all original 23 screens, new flows, 360/390/768/1024/1440 px, keyboard and touch; browser rendering remains unverified. Actual viewport QA also tracked under M09.",
+    "acceptance": [
+      "Verify original and new flows at 360, 390, 768, 1024 and 1440 px.",
+      "Keyboard/touch, table overflow and photo/dialog usability pass; document screenshots and defects."
+    ]
+  },
+  {
+    "id": "M01-05",
+    "title": "[M01-05] ERD, data dictionary, RLS/role matrix, state/transaction architecture and migration order approved as...",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "ERD, data dictionary, RLS/role matrix, state/transaction architecture and migration order approved as logical design on 27 December 2026; no actual database or SQL migration executed.",
+    "acceptance": [
+      "Approval of ERD and logical data dictionary, role matrix and transactional safeguards.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-06",
+    "title": "[M01-06] Seed plan approved: exact 13 manuscript crops, five provinces, fictional sellers, PHP centavos, kg/pie...",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "approved-planning",
+    "description": "Seed plan approved: exact 13 manuscript crops, five provinces, fictional sellers, PHP centavos, kg/piece/bundle and critical test fixtures; data not yet seeded.",
+    "acceptance": [
+      "Approval of 13 crop seed plan, five provinces and synthetic test fixtures.",
+      "Approval recorded in planning documents; implementation/QA is separate."
+    ]
+  },
+  {
+    "id": "M01-07",
+    "title": "[M01-07] Local backlog manifest and issue acceptance criteria prepared",
+    "milestone": "M01",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Local backlog manifest and issue acceptance criteria prepared; publishing to actual GitHub issues and milestones awaits authenticated repository access.",
+    "acceptance": [
+      "Every roadmap ID has a unique issue or explicit planning record with acceptance criteria and milestone.",
+      "Publish to verified public GitHub repo without duplicate IDs; project status matches open/completed work."
+    ]
+  },
+  {
+    "id": "M02-01",
+    "title": "[M02-01] Create GitHub repository (proposed name: nutriapp-v2) and GitHub Project",
+    "milestone": "M02",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Create GitHub repository (proposed name: nutriapp-v2) and GitHub Project.",
+    "acceptance": [
+      "Verified public nutriapp-v2 repository owned by intended GitHub account; Issues enabled.",
+      "Create project board with Backlog, Ready, In progress, In review and Done; record repo link."
+    ]
+  },
+  {
+    "id": "M02-02",
+    "title": "[M02-02] Establish main and dev branches",
+    "milestone": "M02",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Establish main and dev branches; configure PR protections where available.",
+    "acceptance": [
+      "main and dev exist; PR targets dev and stable release targets main.",
+      "Configure protected branch/ruleset controls where available; if unavailable, document manual PR/CI discipline."
+    ]
+  },
+  {
+    "id": "M02-03",
+    "title": "[M02-03] Initialize app with Next.js, TypeScript, Tailwind, shadcn/ui and lint tooling",
+    "milestone": "M02",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Initialize app with Next.js, TypeScript, Tailwind, shadcn/ui and lint tooling; commit lockfile.",
+    "acceptance": [
+      "Fresh Next.js TypeScript app with Tailwind and shadcn/ui foundation, npm lockfile and Node pin.",
+      "Fresh clone installs with npm ci and supports lint, typecheck, test, build scripts."
+    ]
+  },
+  {
+    "id": "M02-04",
+    "title": "[M02-04] Add README, AGENTS.md, CONTRIBUTING.md, .gitignore, .env.example, issue/PR templates",
+    "milestone": "M02",
+    "priority": "P0",
+    "labels": [
+      "documentation",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Add README, AGENTS.md, CONTRIBUTING.md, .gitignore, .env.example, issue/PR templates.",
+    "acceptance": [
+      "README, AGENTS, contributing, .env.example, .gitignore and issue/PR templates present.",
+      "No credentials or original private raw assets committed; owner reviews docs PR."
+    ]
+  },
+  {
+    "id": "M02-05",
+    "title": "[M02-05] Set up Supabase local/development workflow, migrations, synthetic seed data and separated staging/demo...",
+    "milestone": "M02",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Set up Supabase local/development workflow, migrations, synthetic seed data and separated staging/demo data as available.",
+    "acceptance": [
+      "Isolated dev Supabase configuration and versioned migration/seed directory.",
+      "Fresh local migration and synthetic seeds reproducible; RLS default-deny verified, no production reset."
+    ]
+  },
+  {
+    "id": "M02-06",
+    "title": "[M02-06] Configure GitHub Actions for dependency install, lint, type check, tests and build",
+    "milestone": "M02",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Configure GitHub Actions for dependency install, lint, type check, tests and build; add Playwright when routes exist.",
+    "acceptance": [
+      "CI triggers on PRs and dev/main pushes; npm ci, lint, typecheck, test and build pass for an app.",
+      "Failed check blocks acceptance; Playwright and database integration checks added when routes/migrations exist."
+    ]
+  },
+  {
+    "id": "M02-07",
+    "title": "[M02-07] Connect Vercel to GitHub",
+    "milestone": "M02",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Connect Vercel to GitHub; configure preview, staging and production/demo environment variables.",
+    "acceptance": [
+      "Vercel connected to intended GitHub repo; main stable and PR previews separated.",
+      "Environment settings verified; only safe public client values exposed, no production payment credentials."
+    ]
+  },
+  {
+    "id": "M02-08",
+    "title": "[M02-08] Verify first preview deployment and check that private credentials are never client-exposed",
+    "milestone": "M02",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Verify first preview deployment and check that private credentials are never client-exposed.",
+    "acceptance": [
+      "First preview deployment URL opens and smoke check succeeds.",
+      "Record commit and CI status; inspect client bundle/config for accidentally exposed secrets."
+    ]
+  },
+  {
+    "id": "M03-01",
+    "title": "[M03-01] Implement account registration, login, logout and password recovery",
+    "milestone": "M03",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement account registration, login, logout and password recovery.",
+    "acceptance": [
+      "Buyer/farmer register, sign in, sign out and recover password with clear errors.",
+      "Email verification/recovery redirect validated; no session or password leakage."
+    ]
+  },
+  {
+    "id": "M03-02",
+    "title": "[M03-02] Create profiles and buyer/farmer role selection",
+    "milestone": "M03",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Create profiles and buyer/farmer role selection; provision admin accounts server-side only.",
+    "acceptance": [
+      "Profiles generated for valid non-admin registration, role stored server-side.",
+      "Admin provisioned separately; client payload or metadata cannot assign admin."
+    ]
+  },
+  {
+    "id": "M03-03",
+    "title": "[M03-03] Create dashboard layouts, navigation and role-specific route guards",
+    "milestone": "M03",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Create dashboard layouts, navigation and role-specific route guards.",
+    "acceptance": [
+      "Role-specific navigation and protected route redirects match approved designs.",
+      "Direct unauthorized URL/API access denies even when hiding UI is bypassed."
+    ]
+  },
+  {
+    "id": "M03-04",
+    "title": "[M03-04] Implement database row-level security (RLS), server-side authorization and storage access policies",
+    "milestone": "M03",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement database row-level security (RLS), server-side authorization and storage access policies.",
+    "acceptance": [
+      "RLS policies enforce per-role ownership and restricted storage access.",
+      "Direct REST/RPC/storage negative tests deny cross-account data and privileged writes."
+    ]
+  },
+  {
+    "id": "M03-05",
+    "title": "[M03-05] Add profile editing and error/loading/empty states",
+    "milestone": "M03",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Add profile editing and error/loading/empty states.",
+    "acceptance": [
+      "Valid own profile edits persist; invalid fields show actionable errors.",
+      "Loading, empty and error states render and role/state fields cannot be edited."
+    ]
+  },
+  {
+    "id": "M03-06",
+    "title": "[M03-06] Test self-service role escalation, cross-account access and protected pages",
+    "milestone": "M03",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Test self-service role escalation, cross-account access and protected pages.",
+    "acceptance": [
+      "Automated role escalation and unrelated-user direct resource requests fail.",
+      "Valid own resources still work; unauthorized route and session expiration tests pass."
+    ]
+  },
+  {
+    "id": "M04-01",
+    "title": "[M04-01] Implement farmer profile, location, shop details and demo verification",
+    "milestone": "M04",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement farmer profile, location, shop details and demo verification.",
+    "acceptance": [
+      "Synthetic farmer profile with CALABARZON province and verification submission.",
+      "Unverified/revoked farmer excluded from public listings and new reservations."
+    ]
+  },
+  {
+    "id": "M04-02",
+    "title": "[M04-02] Build admin verification review with approve/reject and rationale",
+    "milestone": "M04",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Build admin verification review with approve/reject and rationale.",
+    "acceptance": [
+      "Admin can review pending synthetic verification and approve/reject with reason.",
+      "Only authorized admin mutates state; audited transitions and farmer status update."
+    ]
+  },
+  {
+    "id": "M04-03",
+    "title": "[M04-03] Implement product CRUD, category, unit, price, stock, photo and description",
+    "milestone": "M04",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement product CRUD, category, unit, price, stock, photo and description.",
+    "acceptance": [
+      "Verified farmer CRUD only own products with 13 crop taxonomy, units, prices, inventory and media.",
+      "Invalid price/quantity/unit/media and cross-owner update blocked."
+    ]
+  },
+  {
+    "id": "M04-04",
+    "title": "[M04-04] Build product submission/approval workflow",
+    "milestone": "M04",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Build product submission/approval workflow; publish only approved listings.",
+    "acceptance": [
+      "Only approved listings from verified active farmers are public; draft/pending/rejected hidden.",
+      "Substantive edits pause publication and require reapproval; stock-only retains approval; no stale approval."
+    ]
+  },
+  {
+    "id": "M04-05",
+    "title": "[M04-05] Validate file uploads, restrict verification documents and check ownership",
+    "milestone": "M04",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Validate file uploads, restrict verification documents and check ownership.",
+    "acceptance": [
+      "Validate allowed images, size and ownership; private verification uploads never public.",
+      "Public media access only approved version; unauthorized reads and overwrite attempts denied."
+    ]
+  },
+  {
+    "id": "M04-06",
+    "title": "[M04-06] Test product permissions, status transitions and input validation",
+    "milestone": "M04",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Test product permissions, status transitions and input validation.",
+    "acceptance": [
+      "Test owner/nonowner and unverified actions, stale approval and hidden product behavior.",
+      "Invalid inventory, quantity, price and media inputs fail without inconsistent state."
+    ]
+  },
+  {
+    "id": "M05-01",
+    "title": "[M05-01] Build home, storefront, category browsing, filters and search",
+    "milestone": "M05",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Build home, storefront, category browsing, filters and search.",
+    "acceptance": [
+      "Original storefront layout with approved products, search, filters and safe public fields.",
+      "Pending/revoked/suspended items never show; mobile and empty state tested."
+    ]
+  },
+  {
+    "id": "M05-02",
+    "title": "[M05-02] Build product details, farmer shop pages and available stock display",
+    "milestone": "M05",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Build product details, farmer shop pages and available stock display.",
+    "acceptance": [
+      "Product and farmer storefront details show correct unit price, available stock, fictional seller.",
+      "Unavailable items cannot add invalid quantity; hidden listings not directly accessible."
+    ]
+  },
+  {
+    "id": "M05-03",
+    "title": "[M05-03] Implement persistent cart, quantity updates and removal",
+    "milestone": "M05",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement persistent cart, quantity updates and removal.",
+    "acceptance": [
+      "Buyer cart persists scope, quantity changes and removal; no inventory reserve while cart only.",
+      "Server validates approved product, real current unit and buyer ownership; stale changes visible."
+    ]
+  },
+  {
+    "id": "M05-04",
+    "title": "[M05-04] Build checkout with delivery/contact information and transparent totals",
+    "milestone": "M05",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Build checkout with delivery/contact information and transparent totals.",
+    "acceptance": [
+      "Require resolved delivery policy/fee snapshot and explicit confirmation; show item and delivery totals separately.",
+      "Server recalculates money; no hidden fees or checkout with unknown fee."
+    ]
+  },
+  {
+    "id": "M05-05",
+    "title": "[M05-05] Design parent checkout with seller-specific orders, line-item price snapshots and inventory reservations",
+    "milestone": "M05",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Design parent checkout with seller-specific orders, line-item price snapshots and inventory reservations.",
+    "acceptance": [
+      "One buyer checkout groups seller-specific orders with immutable price/qty/name/address snapshots.",
+      "One reservation per item; idempotent checkout, whole-cart transaction rollback if any line fails."
+    ]
+  },
+  {
+    "id": "M05-06",
+    "title": "[M05-06] Implement order records and stock changes using server-side validation and atomic operations",
+    "milestone": "M05",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement order records and stock changes using server-side validation and atomic operations.",
+    "acceptance": [
+      "Inventory row locks enforce on_hand >= reserved >= 0; reserve, release and consume exactly once.",
+      "No partial checkout or unsafe client-authoritative total/quantity; existing snapshots unaffected by listing edits."
+    ]
+  },
+  {
+    "id": "M05-07",
+    "title": "[M05-07] Test invalid quantities, stale prices, mixed sellers, duplicate requests and concurrent purchases",
+    "milestone": "M05",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Test invalid quantities, stale prices, mixed sellers, duplicate requests and concurrent purchases.",
+    "acceptance": [
+      "Concurrent checkout and mixed seller tests prove no oversell or partial reserve.",
+      "Stale price, invalid unit, duplicate request and failure rollback assertions pass."
+    ]
+  },
+  {
+    "id": "M06-01",
+    "title": "[M06-01] Register/configure Xendit test environment and keep API credentials server-side",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Register/configure Xendit test environment and keep API credentials server-side.",
+    "acceptance": [
+      "Configure TEST-only provider credentials server-side, no PayMongo or live credentials.",
+      "Verify actual provider docs/sandbox expiry, auth, event IDs, statuses and refund support; document mapping."
+    ]
+  },
+  {
+    "id": "M06-02",
+    "title": "[M06-02] Implement a provider-independent payment service and hosted test checkout",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement a provider-independent payment service and hosted test checkout.",
+    "acceptance": [
+      "Server creates intended hosted test attempt and stores reference/expected amount/currency.",
+      "Duplicate attempts reconciled; client redirect never marks paid."
+    ]
+  },
+  {
+    "id": "M06-03",
+    "title": "[M06-03] Implement authenticated provider webhooks, verification and idempotent event processing",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement authenticated provider webhooks, verification and idempotent event processing.",
+    "acceptance": [
+      "Authenticated provider event is verified, matched and deduplicated transactionally.",
+      "Forged/mismatched events rejected or quarantined; no raw sensitive payload logs."
+    ]
+  },
+  {
+    "id": "M06-04",
+    "title": "[M06-04] Reconcile pending, successful, failed, expired and duplicate payment events against order amounts and...",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Reconcile pending, successful, failed, expired and duplicate payment events against order amounts and currency.",
+    "acceptance": [
+      "Pending/success/failure/expiry mappings tested against actual test behavior.",
+      "Verified success cannot regress due to stale events; unknown/late/mismatched results flagged, settled once."
+    ]
+  },
+  {
+    "id": "M06-05",
+    "title": "[M06-05] Handle inventory reservation expiry/cancellation and payment race conditions safely",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Handle inventory reservation expiry/cancellation and payment race conditions safely.",
+    "acceptance": [
+      "Nominal 15-minute reservation only if provider supports; otherwise actual expiry used.",
+      "Ambiguous state keeps reservation until reconciled; late paid after release cannot blindly fulfill."
+    ]
+  },
+  {
+    "id": "M06-06",
+    "title": "[M06-06] Implement farmer order management, manual delivery status and buyer order history",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement farmer order management, manual delivery status and buyer order history.",
+    "acceptance": [
+      "Verified paid seller orders show assigned farmer fulfillment and buyer history.",
+      "Allowed transition and owner checks enforced; no live courier guarantee."
+    ]
+  },
+  {
+    "id": "M06-07",
+    "title": "[M06-07] Implement cancellation and demo return/refund request workflow",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement cancellation and demo return/refund request workflow; distinguish demo actions from provider-supported test refunds.",
+    "acceptance": [
+      "Paid cancellation or return case freezes relevant allocation, reviewed reason and scoped refund.",
+      "Pending/failed not counted as successful; provider test vs internal simulation distinct; no excess refund/restock."
+    ]
+  },
+  {
+    "id": "M06-08",
+    "title": "[M06-08] Test success, failure, expiration, duplicate webhooks, unauthorized status updates and amount mismatch",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Test success, failure, expiration, duplicate webhooks, unauthorized status updates and amount mismatch.",
+    "acceptance": [
+      "Success/failed/expired, duplicate callback, forgery and amount/currency mismatch test cases pass.",
+      "Unauthorized recovery and late event race cannot create duplicate stock consumption or order fulfillment."
+    ]
+  },
+  {
+    "id": "M06-09",
+    "title": "[M06-09] Implement private farmer shipment evidence and buyer receipt evidence",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement private farmer shipment evidence and buyer receipt evidence; receipt is separate from explicit buyer satisfaction. Block acceptance without both evidence records or while disputed.",
+    "acceptance": [
+      "Farmer shipment photo required before shipped; buyer receipt photo required before delivered.",
+      "Private order-scoped access; receipt distinct from satisfaction; missing photo or open case blocks acceptance."
+    ]
+  },
+  {
+    "id": "M06-10",
+    "title": "[M06-10] Implement per-seller simulated held allocation ledger with explicit acceptance and release eligibility",
+    "milestone": "M06",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Implement per-seller simulated held allocation ledger with explicit acceptance and release eligibility; no auto release. Test isolation across sellers, silence, disputes and duplicate release attempts.",
+    "acceptance": [
+      "One simulated allocation per verified seller order; explicit buyer satisfaction, both photos and no dispute required.",
+      "Admin-only release idempotent, no timer release, case freeze and multi-seller isolation tested; no payout transfer."
+    ]
+  },
+  {
+    "id": "M07-01",
+    "title": "[M07-01] Create buyer/farmer conversations with restricted participant access",
+    "milestone": "M07",
+    "priority": "P1",
+    "labels": [
+      "enhancement",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Create buyer/farmer conversations with restricted participant access.",
+    "acceptance": [
+      "Buyer/farmer conversation created with canonical authorized participants and optional matching order context.",
+      "Unrelated user cannot read membership or create context on another order."
+    ]
+  },
+  {
+    "id": "M07-02",
+    "title": "[M07-02] Add realtime messages, unread counts and message validation",
+    "milestone": "M07",
+    "priority": "P1",
+    "labels": [
+      "enhancement",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Add realtime messages, unread counts and message validation.",
+    "acceptance": [
+      "Messages use scoped realtime and safe text rendering; unread counts and unique send key.",
+      "Nonmember subscribe/read/send and author spoofing blocked; retry does not duplicate."
+    ]
+  },
+  {
+    "id": "M07-03",
+    "title": "[M07-03] Add in-app notifications for messages, verification, approvals and order updates",
+    "milestone": "M07",
+    "priority": "P1",
+    "labels": [
+      "enhancement",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Add in-app notifications for messages, verification, approvals and order updates.",
+    "acceptance": [
+      "Recipients receive role-specific deduplicated notifications for supported events.",
+      "Only owner can read/mark read; target route access revalidated; safe summaries."
+    ]
+  },
+  {
+    "id": "M07-04",
+    "title": "[M07-04] Implement ratings/reviews limited to eligible completed purchases",
+    "milestone": "M07",
+    "priority": "P1",
+    "labels": [
+      "enhancement",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Implement ratings/reviews limited to eligible completed purchases.",
+    "acceptance": [
+      "Only buyer with completed eligible order item can submit one rating 1-5 and safe review text.",
+      "Other users and open-case/ineligible items denied; moderated review not self-unhidden."
+    ]
+  },
+  {
+    "id": "M07-05",
+    "title": "[M07-05] Test message privacy, notification ownership and duplicate/ineligible reviews",
+    "milestone": "M07",
+    "priority": "P1",
+    "labels": [
+      "test",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Test message privacy, notification ownership and duplicate/ineligible reviews.",
+    "acceptance": [
+      "Tests deny unrelated conversations, subscriptions, notifications and review mutations.",
+      "Duplicate message/review protections and correct recipient read state validated."
+    ]
+  },
+  {
+    "id": "M08-01",
+    "title": "[M08-01] Build admin summary dashboard, user management and moderation",
+    "milestone": "M08",
+    "priority": "P1",
+    "labels": [
+      "enhancement",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Build admin summary dashboard, user management and moderation.",
+    "acceptance": [
+      "Admin dashboard pending verification/listings/cases and user states correctly scoped.",
+      "Authorized moderation reason and audit; unauthorized actor denied, no public admin password."
+    ]
+  },
+  {
+    "id": "M08-02",
+    "title": "[M08-02] Build order/payment monitoring and return/refund review. Include restricted evidence review, authorize...",
+    "milestone": "M08",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Build order/payment monitoring and return/refund review. Include restricted evidence review, authorized simulated seller allocation release queue, dispute freeze and audit trail.",
+    "acceptance": [
+      "Admin sees order/payment state, restricted proof, case review and seller allocation queue.",
+      "Release requires all gates; open case or prior release blocked, refund outcomes distinct, audit available."
+    ]
+  },
+  {
+    "id": "M08-03",
+    "title": "[M08-03] Add audit events with actor, action, entity, timestamp and safe metadata",
+    "milestone": "M08",
+    "priority": "P0",
+    "labels": [
+      "enhancement",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Add audit events with actor, action, entity, timestamp and safe metadata.",
+    "acceptance": [
+      "Append-only events include actor, action, entity, time, reason and safe correlation metadata.",
+      "Unauthorized edits, raw secrets or private document content not allowed."
+    ]
+  },
+  {
+    "id": "M08-04",
+    "title": "[M08-04] Build farmer analytics: completed sales, volume, top products and trends by date",
+    "milestone": "M08",
+    "priority": "P1",
+    "labels": [
+      "enhancement",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Build farmer analytics: completed sales, volume, top products and trends by date.",
+    "acceptance": [
+      "Farmer sees only own completed sales, quantity by unit and top products/date filter.",
+      "Gross by completion date, verified refunds by refund date; simulated balances separate."
+    ]
+  },
+  {
+    "id": "M08-05",
+    "title": "[M08-05] Build clearly labeled rule-based recommendations from seeded/historical data",
+    "milestone": "M08",
+    "priority": "P1",
+    "labels": [
+      "enhancement",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Build clearly labeled rule-based recommendations from seeded/historical data; show insufficient-data state and avoid unsupported predictions.",
+    "acceptance": [
+      "Restock suggestion derived from documented low stock and demand inputs.",
+      "Insufficient data state shown; no fabricated forecast or market claim."
+    ]
+  },
+  {
+    "id": "M08-06",
+    "title": "[M08-06] Build admin reports with filters and safe CSV export if time permits",
+    "milestone": "M08",
+    "priority": "P1",
+    "labels": [
+      "enhancement",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Build admin reports with filters and safe CSV export if time permits.",
+    "acceptance": [
+      "Admin report uses authorized date-filtered aggregates and PHT boundaries.",
+      "Export if implemented escapes spreadsheet formulas and excludes sensitive fields."
+    ]
+  },
+  {
+    "id": "M08-07",
+    "title": "[M08-07] Verify analytics totals, date/time filtering, tenant isolation and audit records",
+    "milestone": "M08",
+    "priority": "P1",
+    "labels": [
+      "test",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Verify analytics totals, date/time filtering, tenant isolation and audit records.",
+    "acceptance": [
+      "Verify totals and time boundaries with seeded completed and refund events.",
+      "Disputed amount counted once; no cross-seller data; audit correlation validated."
+    ]
+  },
+  {
+    "id": "M09-01",
+    "title": "[M09-01] Review authorization, RLS, uploads, secrets, rate limits and payment event handling",
+    "milestone": "M09",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Review authorization, RLS, uploads, secrets, rate limits and payment event handling.",
+    "acceptance": [
+      "Review role guards/RLS, file validation, API secrets, rate limiting and webhook controls.",
+      "Critical findings fixed and regression tests attached; no exposed secrets."
+    ]
+  },
+  {
+    "id": "M09-02",
+    "title": "[M09-02] Test full buyer → payment → farmer fulfillment → review flow",
+    "milestone": "M09",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Test full buyer → payment → farmer fulfillment → review flow.",
+    "acceptance": [
+      "Full buyer test checkout → farmer shipment → buyer receipt/acceptance → admin release passes.",
+      "Failure and dispute negative cases recorded; seller B remains held independently."
+    ]
+  },
+  {
+    "id": "M09-03",
+    "title": "[M09-03] Test farmer registration → verification → listing → admin approval flow",
+    "milestone": "M09",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Test farmer registration → verification → listing → admin approval flow.",
+    "acceptance": [
+      "Farmer signup → verification → listing → admin approval → public discovery passes.",
+      "Rejected/modified listing hidden; unverified path denied."
+    ]
+  },
+  {
+    "id": "M09-04",
+    "title": "[M09-04] Validate mobile/tablet/desktop layout, keyboard navigation, contrast and form errors",
+    "milestone": "M09",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Validate mobile/tablet/desktop layout, keyboard navigation, contrast and form errors.",
+    "acceptance": [
+      "Test 360/390/768/1024/1440 px, keyboard navigation, contrast, form labels/errors.",
+      "No unintended clipping or horizontal page overflow; record screenshot evidence and fix defects."
+    ]
+  },
+  {
+    "id": "M09-05",
+    "title": "[M09-05] Test slow connections, failed requests, missing records and loading states",
+    "milestone": "M09",
+    "priority": "P1",
+    "labels": [
+      "test",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Test slow connections, failed requests, missing records and loading states.",
+    "acceptance": [
+      "Simulate slow/failed requests, absent records and expired session.",
+      "Loading/empty/retry/error states are honest and safe; retries no duplicate order/payment."
+    ]
+  },
+  {
+    "id": "M09-06",
+    "title": "[M09-06] Review performance and optimize product images and database queries",
+    "milestone": "M09",
+    "priority": "P1",
+    "labels": [
+      "test",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Review performance and optimize product images and database queries.",
+    "acceptance": [
+      "Measure key page performance and query behavior with synthetic dataset.",
+      "Optimize authorized images and paginate/index data; record measured baselines."
+    ]
+  },
+  {
+    "id": "M09-07",
+    "title": "[M09-07] Review dependency vulnerabilities, privacy and demo reset/cleanup",
+    "milestone": "M09",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Review dependency vulnerabilities, privacy and demo reset/cleanup.",
+    "acceptance": [
+      "Review dependency advisories, privacy policy decisions, asset rights and synthetic demo reset.",
+      "No release-blocking vulnerabilities, real PII or unrestricted demo admin; documented safe reset."
+    ]
+  },
+  {
+    "id": "M09-08",
+    "title": "[M09-08] Resolve release-blocking defects",
+    "milestone": "M09",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Resolve release-blocking defects; record non-critical known limitations as GitHub issues.",
+    "acceptance": [
+      "Resolve critical/release blocking defects and rerun relevant tests.",
+      "Non-critical limitations opened as issues; release decision explicit and no false pass claim."
+    ]
+  },
+  {
+    "id": "M10-01",
+    "title": "[M10-01] Prepare stable demo seed data and secure, resettable demo account workflow",
+    "milestone": "M10",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Prepare stable demo seed data and secure, resettable demo account workflow; avoid public unrestricted admin access.",
+    "acceptance": [
+      "Synthetic seed and demo access isolated/resettable with least privilege.",
+      "No unrestricted public admin access or real personal data; asset/credit permissions resolved."
+    ]
+  },
+  {
+    "id": "M10-02",
+    "title": "[M10-02] Verify Vercel production/demo environment, HTTPS, auth redirects and Xendit test webhooks",
+    "milestone": "M10",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Verify Vercel production/demo environment, HTTPS, auth redirects and Xendit test webhooks.",
+    "acceptance": [
+      "Stable Vercel demo HTTPS, auth redirects and test-only webhook route verified.",
+      "Environment separation and secrets checked; no real payment or custody paths."
+    ]
+  },
+  {
+    "id": "M10-03",
+    "title": "[M10-03] Confirm Supabase project is active, quotas and hosting restrictions are understood",
+    "milestone": "M10",
+    "priority": "P1",
+    "labels": [
+      "infrastructure",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Confirm Supabase project is active, quotas and hosting restrictions are understood.",
+    "acceptance": [
+      "Verify Supabase demo availability and relevant usage limits at release time.",
+      "Document limits, recovery and health checks without implying guaranteed uptime."
+    ]
+  },
+  {
+    "id": "M10-04",
+    "title": "[M10-04] Create release PR dev → main, confirm CI, tag v1.0.0 and write release notes",
+    "milestone": "M10",
+    "priority": "P0",
+    "labels": [
+      "infrastructure",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Create release PR dev → main, confirm CI, tag v1.0.0 and write release notes.",
+    "acceptance": [
+      "Release PR dev→main accepted with green CI and verified merge.",
+      "Tag v1.0.0 and release notes accurately reflect implemented features and caveats."
+    ]
+  },
+  {
+    "id": "M10-05",
+    "title": "[M10-05] Run public URL smoke tests on a signed-out browser and mobile viewport",
+    "milestone": "M10",
+    "priority": "P0",
+    "labels": [
+      "test",
+      "P0"
+    ],
+    "state": "open",
+    "description": "Run public URL smoke tests on a signed-out browser and mobile viewport.",
+    "acceptance": [
+      "Public demo URL loads signed out and on representative mobile viewport.",
+      "Safe synthetic flows and links pass smoke test; no private documents published."
+    ]
+  },
+  {
+    "id": "M10-06",
+    "title": "[M10-06] Finish GitHub README: screenshots, live demo URL, install steps, stack, architecture, test instruction...",
+    "milestone": "M10",
+    "priority": "P1",
+    "labels": [
+      "documentation",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Finish GitHub README: screenshots, live demo URL, install steps, stack, architecture, test instructions, limitations and credits.",
+    "acceptance": [
+      "README includes measured/verified demo link, setup, stack, architecture, tests, limitations and authorized credits.",
+      "Screenshots synthetic and permission approved; no unsupported claims."
+    ]
+  },
+  {
+    "id": "M10-07",
+    "title": "[M10-07] Prepare short demo walkthrough, resume bullets and technical interview talking points",
+    "milestone": "M10",
+    "priority": "P1",
+    "labels": [
+      "documentation",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Prepare short demo walkthrough, resume bullets and technical interview talking points.",
+    "acceptance": [
+      "Prepare employer walkthrough, concise resume achievements and interview talking points derived from implemented work.",
+      "Demonstrate real verified feature/tests without claiming live payments."
+    ]
+  },
+  {
+    "id": "M10-08",
+    "title": "[M10-08] Record rollback procedure, known issues and a maintenance checklist",
+    "milestone": "M10",
+    "priority": "P1",
+    "labels": [
+      "documentation",
+      "P1"
+    ],
+    "state": "open",
+    "description": "Record rollback procedure, known issues and a maintenance checklist; recheck before sharing with employers.",
+    "acceptance": [
+      "Document rollback and maintenance checklist, known limitations and recheck schedule.",
+      "Verify stable deployment and access before employer sharing; unresolved risks visible."
+    ]
+  }
+]
