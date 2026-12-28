@@ -1,11 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useActionState } from "react";
+import { login } from "../actions";
 import Link from "next/link";
 import styles from "../auth.module.css";
 
 export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(false);
+  const [state, formAction, pending] = useActionState(login, { error: null });
 
   return (
     <>
@@ -13,7 +15,7 @@ export default function LoginPage() {
 
       <p className={styles.subtitle}>Log in to your Nutri App account.</p>
 
-      <form method="post" onSubmit={(event) => event.preventDefault()}>
+      <form action={formAction} aria-busy={pending}>
         <div className={styles.field}>
           <label htmlFor="email">Email address</label>
 
@@ -56,13 +58,19 @@ export default function LoginPage() {
           </Link>
         </div>
 
-        <button type="submit" className={styles.primary} disabled>
-          Log in
+        {state.error && (
+          <p role="alert" className="mb-3 text-sm text-destructive">
+            {state.error}
+          </p>
+        )}
+
+        <button type="submit" className={styles.primary} disabled={pending}>
+          {pending ? "Logging in..." : "Log in"}
         </button>
       </form>
 
       <p className={styles.bottom}>
-        Don&apos;t have an account?{" "}
+        Don't have an account?{" "}
         <Link href="/register" className={styles.link}>
           Register now
         </Link>
