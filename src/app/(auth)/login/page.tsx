@@ -70,7 +70,7 @@ export default function LoginPage() {
       </form>
 
       <p className={styles.bottom}>
-        Don't have an account?{" "}
+        Don&apos;t have an account?{" "}
         <Link href="/register" className={styles.link}>
           Register now
         </Link>
